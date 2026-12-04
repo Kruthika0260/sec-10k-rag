@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw SEC downloads are large and reproducible: don't commit them
+data/raw/*
+!data/raw/.gitkeep
+
+# data/chroma/ and data/processed/ ARE committed on purpose,
+# so the deployed app works on first visit without re-embedding.
+
+.DS_Store
+.vscode/
